@@ -1,0 +1,56 @@
+{
+  "report_type": "comparison",
+  "generated_at": "2026-07-01T17:18:41.438733",
+  "data": {
+    "winner": "RandomForest",
+    "rankings": [
+      "RandomForest",
+      "GradientBoosting",
+      "LogisticRegression"
+    ],
+    "models": {
+      "RandomForest": {
+        "task": "classification",
+        "metrics": {
+          "accuracy": 1.0,
+          "precision_macro": 1.0,
+          "recall_macro": 1.0,
+          "f1_macro": 1.0
+        },
+        "latency_ms": 11.099560000002384,
+        "latency_p95_ms": 11.855300050228834,
+        "latency_p99_ms": 11.965620052069426,
+        "throughput_per_sec": 4054.214761665357,
+        "peak_memory_mb": 0.04594230651855469
+      },
+      "GradientBoosting": {
+        "task": "classification",
+        "metrics": {
+          "accuracy": 1.0,
+          "precision_macro": 1.0,
+          "recall_macro": 1.0,
+          "f1_macro": 1.0
+        },
+        "latency_ms": 1.4645600225776434,
+        "latency_p95_ms": 1.5895199496299028,
+        "latency_p99_ms": 1.6043039131909609,
+        "throughput_per_sec": 30725.95134803656,
+        "peak_memory_mb": 0.009095191955566406
+      },
+      "LogisticRegression": {
+        "task": "classification",
+        "metrics": {
+          "accuracy": 1.0,
+          "precision_macro": 1.0,
+          "recall_macro": 1.0,
+          "f1_macro": 1.0
+        },
+        "latency_ms": 0.2317999955266714,
+        "latency_p95_ms": 0.30585997737944126,
+        "latency_p99_ms": 0.31549197621643543,
+        "throughput_per_sec": 194132.87691294283,
+        "peak_memory_mb": 0.0051631927490234375
+      }
+    }
+  }
+}
